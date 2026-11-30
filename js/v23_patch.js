@@ -40,7 +40,7 @@
     { name: 'Hatcuping', ver: 'v24.0', loc: 20000, features: 226, quizzes: 240, achievements: 226, color: '#67e8f9', icon: '⭐', tech: ['Canvas','WebAudio','Touch'], complexity: 7.9, testCoverage: 76, uxScore: 91 },
     { name: 'CCF', ver: 'v20.0', loc: 18200, features: 210, quizzes: 240, achievements: 210, color: '#a3e635', icon: '🏛', tech: ['PWA','Canvas','Geolocation'], complexity: 7.7, testCoverage: 85, uxScore: 89 }
   ];
-  var TOTAL_LOC = 310000;
+  var TOTAL_LOC = 230000;
   var TOTAL_SESSIONS = 10800;
 
   /* ================================================================
@@ -1019,7 +1019,7 @@
       obs.observe(section);
     });
 
-    showToast('v23.0', '8 new analytics canvases • 310K+ LOC • 12 SFX • Project data updated');
+    // 2026-11-30 로드 알림 제거: showToast('v23.0', '8 new analytics canvases • 310K+ LOC • 12 SFX • Project data updated');
   }
 
   /* ================================================================

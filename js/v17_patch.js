@@ -41,7 +41,7 @@
     { name: 'Hatcuping', ver: 'v18.0', loc: 12200, features: 154, quizzes: 150, achievements: 154, color: '#67e8f9', icon: '⭐' },
     { name: 'CCF', ver: 'v14.0', loc: 10600, features: 138, quizzes: 150, achievements: 138, color: '#a3e635', icon: '🏛' }
   ];
-  var TOTAL_LOC = 192000;
+  var TOTAL_LOC = 230000;
   var TOTAL_SESSIONS = 7200;
   var TECHS = ['Three.js','Tone.js','Canvas','Web Audio','Leaflet','WebGL2','PWA','OSRM','Playwright','Touch','Camera API','Computer Vision'];
 
@@ -208,8 +208,8 @@
    * ================================================================ */
   var banner = el('div', { className: 'v17-banner', innerHTML:
     '<div class="v17-banner-inner">' +
-    '<span class="v17-banner-badge">v17.0</span>' +
-    '<span class="v17-banner-text"><strong>Portfolio v17.0</strong> — 8 new Canvas sections: Release Cadence Heatmap, Tech Sunburst, Maturity Radar, Feature Velocity Gauge, Cross-Tech Matrix, LOC Waterfall, Quiz Coverage Map, Achievement Constellation. <strong>192K+ LOC</strong> across 12 auto-evolving projects.</span>' +
+    '<span class="v17-banner-badge">v29.0</span>' +
+    '<span class="v17-banner-text"><strong>Portfolio v29.0</strong> — 8 new Canvas sections: Release Cadence Heatmap, Tech Sunburst, Maturity Radar, Feature Velocity Gauge, Cross-Tech Matrix, LOC Waterfall, Quiz Coverage Map, Achievement Constellation. <strong>230K+ LOC</strong> across 12 auto-evolving projects.</span>' +
     '</div>' });
   var projectsSection = $('#projects');
   if (projectsSection) projectsSection.parentNode.insertBefore(banner, projectsSection);
@@ -232,7 +232,7 @@
    * ================================================================ */
   var spotData = [
     { tier: 'PRISM', tierBg: 'rgba(34,211,238,.2)', tierColor: '#22d3ee', name: 'History RPG', ver: 'v22.0', desc: '한국사 영걸전 3D 전략 RPG. 첩보정보망 8요원, 외교동맹관계도 8세력, 영웅가계도 6세대 13인, 병법서연구소 12종 Canvas.', tags: ['Three.js', '3D', 'Canvas', 'Web Audio', 'Tactics'], stats: [{ n: '225', l: 'Quizzes' }, { n: '156', l: 'Achievements' }, { n: '23.8K', l: 'LOC' }, { n: 'v22', l: 'Version' }] },
-    { tier: 'NEXTERA', tierBg: 'rgba(74,222,128,.2)', tierColor: '#4ade80', name: 'SmartGolf', ver: 'v30.0', desc: '전국 590개 골프장 PWA. 스윙스피드존분석기 14클럽, 코스매니지먼트플래너 18홀, 퍼팅브레이크시뮬 3D Canvas.', tags: ['Leaflet', 'OSRM', 'PWA', 'Canvas', 'GeoJSON'], stats: [{ n: '590', l: 'Courses' }, { n: '197', l: 'Achievements' }, { n: '22.2K', l: 'LOC' }, { n: 'v30', l: 'Version' }] },
+    { tier: 'NEXTERA', tierBg: 'rgba(74,222,128,.2)', tierColor: '#4ade80', name: 'SmartGolf', ver: 'v30.0', desc: '전국 약 570개 골프장 PWA. 스윙스피드존분석기 14클럽, 코스매니지먼트플래너 18홀, 퍼팅브레이크시뮬 3D Canvas.', tags: ['Leaflet', 'OSRM', 'PWA', 'Canvas', 'GeoJSON'], stats: [{ n: '570+', l: 'Courses' }, { n: '197', l: 'Achievements' }, { n: '22.2K', l: 'LOC' }, { n: 'v30', l: 'Version' }] },
     { tier: 'PRISM', tierBg: 'rgba(167,139,250,.2)', tierColor: '#a78bfa', name: 'Piano', ver: 'v18.0', desc: 'Tone.js 피아노 리듬게임. 152곡, 실시간템포트래커 Canvas, AB구간반복연습기, 음악장르탐험기 10종.', tags: ['Tone.js', 'Canvas', 'Rhythm', 'Web Audio', 'Music'], stats: [{ n: '152', l: 'Songs' }, { n: '156', l: 'Achievements' }, { n: '19.5K', l: 'LOC' }, { n: 'v18', l: 'Version' }] },
     { tier: 'PRISM', tierBg: 'rgba(244,63,94,.2)', tierColor: '#f43f5e', name: 'Boxing', ver: 'v19.0', desc: '3D 복싱 트레이너. 트레이닝캠프플래너 8주, 풀트워크드릴매트릭스 12종, 펀치포스추정기 Canvas.', tags: ['Three.js', '3D', 'Web Audio', 'Canvas', 'Physics'], stats: [{ n: '165', l: 'Quizzes' }, { n: '154', l: 'Achievements' }, { n: '18.2K', l: 'LOC' }, { n: 'v19', l: 'Version' }] }
   ];
@@ -1064,7 +1064,7 @@
     }
     streakCard.appendChild(row);
     streakCard.innerHTML += '<div class="v17-streak-stats">' +
-      '<div class="v17-streak-stat"><div class="ss-num">192K</div><div class="ss-lbl">Total LOC</div></div>' +
+      '<div class="v17-streak-stat"><div class="ss-num">230K</div><div class="ss-lbl">Total LOC</div></div>' +
       '<div class="v17-streak-stat"><div class="ss-num">7,200</div><div class="ss-lbl">AI Sessions</div></div>' +
       '<div class="v17-streak-stat"><div class="ss-num">12</div><div class="ss-lbl">Active Repos</div></div>' +
       '<div class="v17-streak-stat"><div class="ss-num">1,933</div><div class="ss-lbl">Total Achievements</div></div>' +
@@ -1190,7 +1190,7 @@
   var visits = parseInt(localStorage.getItem('portfolio-visits') || '0', 10) + 1;
   localStorage.setItem('portfolio-visits', visits);
   setTimeout(function () {
-    toast('AI Portfolio v17.0', '8 new Canvas sections added. <strong>192K+ LOC</strong> across 12 projects. <div class="v17-visit"><span class="v17-pulse"></span>Visit #' + visits + '</div>');
+    // 2026-11-30 로드 알림 제거: toast('AI Portfolio v17.0', '8 new Canvas sections added. <strong>230K+ LOC</strong> across 12 projects. <div class="v17-visit"><span class="v17-pulse"></span>Visit #' + visits + '</div>');
   }, 2200);
 
   /* ================================================================

@@ -41,7 +41,7 @@
     { name: 'Hatcuping', ver: 'v19.0', loc: 13600, features: 166, quizzes: 165, achievements: 166, color: '#67e8f9', icon: '⭐' },
     { name: 'CCF', ver: 'v15.0', loc: 11800, features: 148, quizzes: 160, achievements: 148, color: '#a3e635', icon: '🏛' }
   ];
-  var TOTAL_LOC = 210000;
+  var TOTAL_LOC = 230000;
   var TOTAL_SESSIONS = 7800;
   var TECHS = ['Three.js','Tone.js','Canvas','Web Audio','Leaflet','WebGL2','PWA','OSRM','Playwright','Touch','Camera API','Computer Vision'];
 
@@ -568,7 +568,7 @@
 
     var scores = [
       { label: 'Projects', value: '12', grade: 'S', color: '#f59e0b' },
-      { label: 'Total LOC', value: '210K+', grade: 'S', color: '#22c55e' },
+      { label: 'Total LOC', value: '230K+', grade: 'S', color: '#22c55e' },
       { label: 'Features', value: totalF.toString(), grade: 'S', color: '#6366f1' },
       { label: 'Quizzes', value: totalQ.toString(), grade: 'A+', color: '#22d3ee' },
       { label: 'Achievements', value: totalAch.toString(), grade: 'S', color: '#f43f5e' },
@@ -686,7 +686,7 @@
 
     [
       { val: '12', label: 'Active Projects' },
-      { val: '210K+', label: 'Lines of Code' },
+      { val: '230K+', label: 'Lines of Code' },
       { val: totalF.toString(), label: 'Total Features' },
       { val: totalQ.toString(), label: 'Total Quizzes' },
       { val: totalAch.toString(), label: 'Achievements' },
@@ -798,7 +798,7 @@
           showCompare(pName, other);
         }
       });
-      actions.appendChild(compareBtn);
+      /* 2026-11-30: 카드마다 'Compare'(v17)와 '↔ Compare'(v18) 두 개가 겹쳐 v17의 '두 카드 골라 비교' 하나만 둔다 */
     });
 
     // Scroll ring
@@ -818,7 +818,7 @@
 
     // Welcome toast
     setTimeout(function () {
-      showToast('v18.0 Loaded', '8 new Canvas visualizations + updated project data for all 12 repos');
+      // 2026-11-30 로드 알림 제거: showToast('v18.0 Loaded', '8 new Canvas visualizations + updated project data for all 12 repos');
     }, 1500);
 
     // Visit counter
@@ -896,7 +896,7 @@
     if (!navLinks) return;
     var existing = navLinks.querySelector('[data-section="v18-kpi"]');
     if (existing) return;
-    var link = el('a', { href: '#v18-kpi', 'data-section': 'v18-kpi', textContent: 'v18' });
+    var link = el('a', { href: '#v18-kpi', 'data-section': 'v18-kpi', textContent: 'Analytics' });
     navLinks.insertBefore(link, navLinks.querySelector('#themeToggle'));
   }
 

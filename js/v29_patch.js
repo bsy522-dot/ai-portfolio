@@ -40,7 +40,7 @@
     { name: 'Golf Tracker', ver: 'v28.0', loc: 28400, features: 315, quizzes: 315, achievements: 192, color: '#86efac', icon: '⛳', tech: ['Canvas','WebAudio','PWA'], complexity: 8.6, testCoverage: 89, uxScore: 93, monthlyGrowth: 3.3 },
     { name: 'CCF', ver: 'v26.0', loc: 24400, features: 330, quizzes: 330, achievements: 282, color: '#a3e635', icon: '🏛', tech: ['PWA','Canvas','Geolocation'], complexity: 8.4, testCoverage: 91, uxScore: 94, monthlyGrowth: 3.1 }
   ];
-  var TOTAL_LOC = 430000;
+  var TOTAL_LOC = 230000;
   var TOTAL_SESSIONS = 14400;
 
   /* ================================================================
@@ -620,7 +620,7 @@
       sfx('velocity');
     });
 
-    return { title: 'Feature Velocity Burndown', sub: '11 Projects Monthly Feature Delivery Rate + 3-Month Forecast', canvas: cc.canvas, draw: draw };
+    return { title: 'Feature Velocity Burndown', sub: '12 Projects Monthly Feature Delivery Rate + 3-Month Forecast', canvas: cc.canvas, draw: draw };
   }
 
   /* ================================================================
@@ -1410,5 +1410,5 @@
     setTimeout(injectSections, 300);
   }
 
-  showToast('v29.0 Loaded', '8 Tools: Pipeline + Reuse + Velocity + Treemap + Retention + A11y + PerfBudget + Evolution');
+  // 2026-11-30 로드 알림 제거: showToast('v29.0 Loaded', '8 Tools: Pipeline + Reuse + Velocity + Treemap + Retention + A11y + PerfBudget + Evolution');
 })();

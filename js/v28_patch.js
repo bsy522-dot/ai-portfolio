@@ -40,7 +40,7 @@
     { name: 'Hatcuping', ver: 'v29.0', loc: 25400, features: 286, quizzes: 315, achievements: 286, color: '#67e8f9', icon: '⭐', tech: ['Canvas','WebAudio','Touch'], complexity: 8.5, testCoverage: 81, uxScore: 96, monthlyGrowth: 3.3 },
     { name: 'CCF', ver: 'v25.0', loc: 23400, features: 270, quizzes: 315, achievements: 270, color: '#a3e635', icon: '🏛', tech: ['PWA','Canvas','Geolocation'], complexity: 8.3, testCoverage: 90, uxScore: 94, monthlyGrowth: 3.0 }
   ];
-  var TOTAL_LOC = 410000;
+  var TOTAL_LOC = 230000;
   var TOTAL_SESSIONS = 13800;
 
   /* ================================================================
@@ -1183,5 +1183,5 @@
     setTimeout(injectSections, 300);
   }
 
-  showToast('v28.0 Loaded', '8 Analytics: Cadence + API Patterns + Trajectory + DX + Innovation + Risk + Synergy + ROI');
+  // 2026-11-30 로드 알림 제거: showToast('v28.0 Loaded', '8 Analytics: Cadence + API Patterns + Trajectory + DX + Innovation + Risk + Synergy + ROI');
 })();

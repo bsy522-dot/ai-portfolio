@@ -40,7 +40,7 @@
     { name: 'Hatcuping', ver: 'v26.0', loc: 22200, features: 250, quizzes: 270, achievements: 250, color: '#67e8f9', icon: '⭐', tech: ['Canvas','WebAudio','Touch'], complexity: 8.1, testCoverage: 78, uxScore: 93 },
     { name: 'CCF', ver: 'v22.0', loc: 20200, features: 234, quizzes: 270, achievements: 234, color: '#a3e635', icon: '🏛', tech: ['PWA','Canvas','Geolocation'], complexity: 7.9, testCoverage: 87, uxScore: 91 }
   ];
-  var TOTAL_LOC = 350000;
+  var TOTAL_LOC = 230000;
   var TOTAL_SESSIONS = 12000;
 
   /* ================================================================
@@ -1001,7 +1001,7 @@
     avgCoverage = (avgCoverage / PROJECTS.length).toFixed(1);
 
     var kpis = [
-      { label: 'Total LOC', value: TOTAL_LOC, display: '350K+', max: 500000, color: '#6366f1' },
+      { label: 'Total LOC', value: TOTAL_LOC, display: '230K+', max: 500000, color: '#6366f1' },
       { label: 'Features', value: totalFeatures, display: totalFeatures.toString(), max: 4000, color: '#22d3ee' },
       { label: 'Quizzes', value: totalQuizzes, display: totalQuizzes.toString(), max: 4500, color: '#4ade80' },
       { label: 'Achievements', value: totalAchievements, display: totalAchievements.toString(), max: 4000, color: '#fbbf24' },
@@ -1046,7 +1046,7 @@
       ctx.fillText('Portfolio Summary Dashboard', W / 2, 22);
       ctx.font = '11px -apple-system,sans-serif';
       ctx.fillStyle = cText2();
-      ctx.fillText('6 KPIs across 12 projects — NEXTERA + PRISM v25.0 snapshot', W / 2, 38);
+      ctx.fillText('6 KPIs across 12 projects — NEXTERA + PRISM v29.0 snapshot', W / 2, 38);
 
       var cols = 3, rows = 2;
       var gR = 42;
@@ -1116,7 +1116,7 @@
       { id: 'v25-journey', title: 'User Experience Journey Funnel', sub: '5-stage user lifecycle — retention and conversion rates', builder: function (wrap) { wrap.appendChild(buildUXJourneyFunnel()); }, sfxName: 'journey' },
       { id: 'v25-lighthouse', title: 'Performance Lighthouse Audit', sub: '4 Lighthouse metrics — click to cycle 12 projects', builder: function (wrap) { wrap.appendChild(buildPerformanceLighthouse()); }, sfxName: 'lighthouse' },
       { id: 'v25-treemap', title: 'Code Complexity Treemap', sub: 'Area=LOC, Color=Complexity — hover for project details', builder: function (wrap) { wrap.appendChild(buildComplexityTreemap()); }, sfxName: 'treemap' },
-      { id: 'v25-summary', title: 'Portfolio Summary Dashboard', sub: '6 KPI gauges — NEXTERA + PRISM v25.0 comprehensive snapshot', builder: function (wrap) { wrap.appendChild(buildSummaryDashboard()); }, sfxName: 'summary' }
+      { id: 'v25-summary', title: 'Portfolio Summary Dashboard', sub: '6 KPI gauges — NEXTERA + PRISM v29.0 comprehensive snapshot', builder: function (wrap) { wrap.appendChild(buildSummaryDashboard()); }, sfxName: 'summary' }
     ];
 
     sections.forEach(function (sec) {
@@ -1136,7 +1136,7 @@
       obs.observe(section);
     });
 
-    showToast('v25.0', '8 new analytics canvases • 350K+ LOC • 16 SFX • All 12 project data updated');
+    // 2026-11-30 로드 알림 제거: showToast('v25.0', '8 new analytics canvases • 350K+ LOC • 16 SFX • All 12 project data updated');
   }
 
   /* ================================================================

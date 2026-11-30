@@ -797,7 +797,7 @@
     }
     updateKPIs();
     setupCompare();
-    showToast('v19.0 Loaded', '8 new Canvas analytics • 12 projects updated • Shift+1~8 shortcuts');
+    // 2026-11-30 로드 알림 제거: showToast('v19.0 Loaded', '8 new Canvas analytics • 12 projects updated • Shift+1~8 shortcuts');
   }
 
   if (document.readyState === 'loading') {

@@ -40,7 +40,7 @@
     { name: 'Hatcuping', ver: 'v21.0', loc: 16600, features: 190, quizzes: 195, achievements: 190, color: '#67e8f9', icon: '⭐' },
     { name: 'CCF', ver: 'v17.0', loc: 14800, features: 174, quizzes: 195, achievements: 174, color: '#a3e635', icon: '🏛' }
   ];
-  var TOTAL_LOC = 250000;
+  var TOTAL_LOC = 230000;
   var TOTAL_SESSIONS = 9000;
 
   /* ================================================================
@@ -802,7 +802,7 @@
     sections.forEach(function (sec) {
       anchor.parentNode.insertBefore(sec, anchor);
     });
-    showToast('v20.0 Loaded', '8 new analytics: Dependency Graph, Code Health, Innovation Bubble, Heatmap, Benchmark, Diversity, Impact Matrix, Evolution Timeline');
+    // 2026-11-30 로드 알림 제거: showToast('v20.0 Loaded', '8 new analytics: Dependency Graph, Code Health, Innovation Bubble, Heatmap, Benchmark, Diversity, Impact Matrix, Evolution Timeline');
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

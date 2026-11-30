@@ -40,7 +40,7 @@
     { name: 'Hatcuping', ver: 'v27.0', loc: 23400, features: 262, quizzes: 285, achievements: 262, color: '#67e8f9', icon: '⭐', tech: ['Canvas','WebAudio','Touch'], complexity: 8.2, testCoverage: 79, uxScore: 94 },
     { name: 'CCF', ver: 'v23.0', loc: 21200, features: 246, quizzes: 285, achievements: 246, color: '#a3e635', icon: '🏛', tech: ['PWA','Canvas','Geolocation'], complexity: 8.0, testCoverage: 88, uxScore: 92 }
   ];
-  var TOTAL_LOC = 370000;
+  var TOTAL_LOC = 230000;
   var TOTAL_SESSIONS = 12600;
 
   /* ================================================================
@@ -358,8 +358,8 @@
       { ver: 'v18', date: '2025-09', desc: 'PWA + Service Workers deployed', features: 420, color: '#fbbf24' },
       { ver: 'v20', date: '2025-11', desc: '200K LOC milestone reached', features: 800, color: '#f43f5e' },
       { ver: 'v22', date: '2026-03', desc: 'Quiz system 2000+ questions', features: 1600, color: '#a78bfa' },
-      { ver: 'v24', date: '2026-06', desc: '300K LOC, 2500+ achievements', features: 2800, color: '#fb923c' },
-      { ver: 'v26', date: '2026-08', desc: '370K LOC, 12 repos auto-evolving', features: 3200, color: '#c084fc' }
+      { ver: 'v24', date: '2026-06', desc: '2500+ achievements', features: 2800, color: '#fb923c' },
+      { ver: 'v26', date: '2026-08', desc: '12 repos auto-evolving', features: 3200, color: '#c084fc' }
     ];
 
     function draw() {
@@ -1032,7 +1032,7 @@
       obs.observe(section);
     });
 
-    showToast('v26.0', '8 new analytics canvases • 370K+ LOC • 16 SFX • All 12 project data updated');
+    // 2026-11-30 로드 알림 제거: showToast('v26.0', '8 new analytics canvases • 370K+ LOC • 16 SFX • All 12 project data updated');
   }
 
   /* ================================================================
